@@ -24,7 +24,7 @@ The table below is an early attempt of matching analytical methods to data chara
 
 #### Pairwise Correlation
 
-Combines functions from base R, *{corrr}* , *{corrplot}* ,*{TTR}*|
+Combines functions from base R, *{corrr}* , *{corrplot}* ,*{TTR}*
 
 
 #### Classification Intervals
